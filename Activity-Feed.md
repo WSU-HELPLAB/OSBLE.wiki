@@ -1,4 +1,4 @@
-# Activity Feed
+<!-- # Activity Feed -->
 The OSBLE+ activity feed is very analogous to Facebook's activity feed.  The activity feed presents a constantly updating list of programming activities being performed by you and other classmates that you follow.  By default, the activity feed will show up in the same area as the main solution explorer, often on the right- or left-hand side of the screen.  
 
 ![](https://github.com/WSU-HELPLAB/OSBLE/wiki/Activity_Feed_feed1.png)
