@@ -1,2 +1,16 @@
-* [Home](https://github.com/WSU-HELPLAB/OSBLE/wiki/Home)
-* [Activity Feed](https://github.com/WSU-HELPLAB/OSBLE/wiki/Activity-Feed)
+* [Home](../Home)
+---
+**_OSBLE+ Visual Studio Plugin Usage_**
+* [Installation Guide](../Installation-Guide)
+	* [Starting the OSBLE+ VS Plugin for the first time](../Starting-the-OSBLE+-VS-Plugin-for-the-first-time)
+	* [Retrieving a forgotten email address](../Forgot-Email)
+	* [Retrieving a forgotten password](../Forgot-Password)
+* [Beginner's guide](../Basic-OSBLE+-VS-Plugin-Usage)
+	* [Signing up for a course](../Course-Search)
+	* [Activity feed](../Activity-Feed)
+	* [Asking for help](../Ask-for-Help)
+* [Submitting an Assignment](../Submitting-an-Assignment)
+	* [Verifying Submission](../Submission-Verification)
+* [Uninstalling the OSBLE+ VS Plugin](../Uninstalling-the-OSBLE+-VS-Plugin)
+* [Privacy Policy](../Privacy-Policy)
+* [Recent Changes](../Recent-Changes)
