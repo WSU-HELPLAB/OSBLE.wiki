@@ -5,7 +5,7 @@
 	* [Starting the OSBLE+ VS Plugin for the first time](Starting-the-OSBLE+-VS-Plugin-for-the-first-time)
 	* [Retrieving a forgotten email address](Forgot-Email)
 	* [Retrieving a forgotten password](Forgot-Password)
-* [Beginner's guide](../Basic-OSBLE+-VS-Plugin-Usage)
+* [Beginner's guide](Basic-OSBLE+-VS-Plugin-Usage)
 	* [Signing up for a course](Course-Search)
 	* [Activity feed](Activity-Feed)
 	* [Asking for help](Ask-for-Help)
