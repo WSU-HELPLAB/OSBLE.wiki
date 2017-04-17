@@ -1,6 +1,6 @@
 # OSBLE+ Visual Studio Plugin
 
-OSBIDE is a plugin for Microsoft's Visual Studio that transforms your programming course into a social learning environment that encourages communication and collaboration between students, instructors, and TAs. The OSBLE+ VS Plugin is modified from the OSBIDE plugin found at: [https://osbide.codeplex.com/](https://osbide.codeplex.com/) for use in OSBLE{"+"}.
+OSBIDE is a plugin for Microsoft's Visual Studio that transforms your programming course into a social learning environment that encourages communication and collaboration between students, instructors, and TAs. The OSBLE+ VS Plugin is modified from the OSBIDE plugin found at: [https://osbide.codeplex.com/](https://osbide.codeplex.com/) for use in OSBLE+.
 
 # OSBLE+ Visual Studio Plugin Usage
 * [Installation Guide](Installation-Guide)

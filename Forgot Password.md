@@ -1,5 +1,5 @@
 # Retrieving a Forgotten Password
-If you've forgotten your password, click the "help" link next to the "Password" label in the OSBLE{"+"} VS Plugin login window:
+If you've forgotten your password, click the "help" link next to the "Password" label in the OSBLE+ VS Plugin login window:
 
 ![](Forgot_Password_login2.png)
 

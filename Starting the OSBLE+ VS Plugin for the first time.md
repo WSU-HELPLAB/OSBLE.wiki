@@ -1,5 +1,5 @@
-# Starting the OSBLE{"+"} VS plugin for the First Time
-After installing the OSBLE{"+"} VS plugin and upon your next fresh launch of Visual Studio, you will be greeted with a welcome message asking you to log into the OSBLE{"+"} VS plugin.  
+# Starting the OSBLE+ VS plugin for the First Time
+After installing the OSBLE+ VS plugin and upon your next fresh launch of Visual Studio, you will be greeted with a welcome message asking you to log into the OSBLE+ VS plugin.  
 
 ![](Starting_the_OSBLE+_VS_Plugin_for_the_first_time_firstrun1.png)
 
@@ -7,12 +7,12 @@ After clicking the OK button to acknowledge the dialog, Visual Studio will conti
 
 ![](Starting_the_OSBLE+_VS_Plugin_for_the_first_time_firstrun2.png)
 
-## Logging into the OSBLE{"+"} VS plugin
-To log into the OSBLE{"+"} VS plugin, go to the TOOLS menu and select "Log into OSBLE{"+"}."  
+## Logging into the OSBLE+ VS plugin
+To log into the OSBLE+ VS plugin, go to the TOOLS menu and select "Log into OSBLE+."  
 
 ![](Starting_the_OSBLE+_VS_Plugin_for_the_first_time_login.png)
 
-This will open the OSBLE{"+"} VS plugin login dialog. 
+This will open the OSBLE+ VS plugin login dialog. 
 
 ![](Starting_the_OSBLE+_VS_Plugin_for_the_first_time_login2.png)
 

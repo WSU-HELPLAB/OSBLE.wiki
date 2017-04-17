@@ -1,7 +1,7 @@
 # Adding Courses in OSBLE+
-In order to submit assignments using the OSBLE{"+"} Visual Studio Plugin, you must be registered for the relevant course.  To do so, you may visit the [OSBLE+ website](http://plus.osble.org) in your web browser or click the "View OSBLE{"+"} in your browser" icon in the toolbar menu  
+In order to submit assignments using the OSBLE+ Visual Studio Plugin, you must be registered for the relevant course.  To do so, you may visit the [OSBLE+ website](http://plus.osble.org) in your web browser or click the "View OSBLE+ in your browser" icon in the toolbar menu  
 
-If you do not have an OSBLE{"+"}  account you'll need to create an account first. Click "Sign Up" on the OSBLE{"+"}  home page.
+If you do not have an OSBLE+  account you'll need to create an account first. Click "Sign Up" on the OSBLE+  home page.
 
 ![](Course_Search_osble_home.png)
 
@@ -26,7 +26,7 @@ Use the dropdowns to filter course name and number
 
 ![](Course_Search_coursesearch4.png)
 
-After clicking the "Join" (![](Course_Search_join_course.png)) button OSBLE{"+"} will inform you that your request to join the course has been sent to the instructor:
+After clicking the "Join" (![](Course_Search_join_course.png)) button OSBLE+ will inform you that your request to join the course has been sent to the instructor:
 
 ![](Course_Search_coursesearch5.png)
 

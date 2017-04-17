@@ -1,5 +1,5 @@
-# Submitting an Assignment Using the OSBLE{"+"} VS Plugin
-This tutorial demonstrates how to submit an assignment using OSBLE{"+"} VS Plugin.  Before you submit an assignment, please be sure that you have an active solution open inside of Visual Studio:
+# Submitting an Assignment Using the OSBLE+ VS Plugin
+This tutorial demonstrates how to submit an assignment using OSBLE+ VS Plugin.  Before you submit an assignment, please be sure that you have an active solution open inside of Visual Studio:
 
 ![](Submitting_an_Assignment_submit1.png)
 
@@ -19,5 +19,5 @@ Next, click the submit button at the bottom of the window.  Once submitted, you 
 ![](Submitting_an_Assignment_submit4.png)
 
 ## Troubleshooting
-If you do not see the "Submit Assignment" menu option, it is likely that OSBLE{"+"} VS Plugin is either disabled or not installed.  Please download the OSBLE{"+"} VS Plugin from the appropriate link on this site.
+If you do not see the "Submit Assignment" menu option, it is likely that OSBLE+ VS Plugin is either disabled or not installed.  Please download the OSBLE+ VS Plugin from the appropriate link on this site.
 
