@@ -6,18 +6,18 @@
 # Basic OSBLE{"+"} VS Plugin Usage
 When installed, the OSBLE{"+"} VS Plugin exposes the OSBLE{"+"} VS Plugin toolbar inside of Visual Studio.  On most systems, the OSBLE{"+"} VS Plugin toolbar will appear underneath the main menu options near the right-side of the screen:
 
-![](Basic OSBLE+ VS Plugin Usage_basic1.png)
+![](Basic_OSBLE+_VS_Plugin_Usage_basic1.png)
 
 If the OSBLE{"+"} VS Plugin toolbar did not automatically appear, it can be opened manually by right-clicking on empty space in the toolbar area and selecting "OSBLE{"+"} Toolbar."
 
-![](Basic OSBLE+ VS Plugin Usage_missing_toolbar.png)
+![](Basic_OSBLE+_VS_Plugin_Usage_missing_toolbar.png)
 
 From left to right, the toolbar actions are: log in, activity feed, profile, help, and web browser.
 
-![](Basic OSBLE+ VS Plugin Usage_osbide-toolbar.png)
+![](Basic_OSBLE+_VS_Plugin_Usage_osbide-toolbar.png)
 
 ## Log in Action
-Clicking the "log in" button brings up the same login window found underneath the "Tools" menu.  When you are logged into the OSBLE{"+"} VS Plugin, the background changes from inactive ![](Basic OSBLE+ VS Plugin Usage_basic4.png) to active (yellow background) ![](Basic OSBLE+ VS Plugin Usage_basic5.png).  As long as you are logged into OSBIDE, you have access to the other OSBIDE components.  
+Clicking the "log in" button brings up the same login window found underneath the "Tools" menu.  When you are logged into the OSBLE{"+"} VS Plugin, the background changes from inactive ![](Basic_OSBLE+_VS_Plugin_Usage_basic4.png) to active (yellow background) ![](Basic_OSBLE+_VS_Plugin_Usage_basic5.png).  As long as you are logged into OSBIDE, you have access to the other OSBIDE components.  
 
 ## Activity Feed Action
 Information about the activity feed is on its own [Activity Feed](Activity-Feed) page.
