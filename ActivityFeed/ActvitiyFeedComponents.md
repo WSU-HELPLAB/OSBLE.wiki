@@ -1,2 +1,2 @@
-#Components of an Activity Feed Post
-![Activity Feed Components](FeedComponents.png)
+# Components of an Activity Feed Post
+![Activity Feed Components](ActivityFeed/FeedComponents.png)
