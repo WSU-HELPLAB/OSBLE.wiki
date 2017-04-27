@@ -1,4 +1,4 @@
-# Welcome to OSBLE+
+## Welcome to OSBLE+
 OSBLE+ uses a modified version of [OSBIDE](http://osbide.codeplex.com) which is an open-source plugin for Visual Studio that aims to increase the understanding of how interactions within an IDE are related to academic performance.  OSBIDE has been developed by members of the Human-centered Environments for Learning and Programming (HELP) Lab (http://helplab.org) in the School of Electrical Engineering and Computer Science at Washington State University. The HELP Lab is directed by Dr. Chris Hundhausen. As teachers and researchers, the developers of OSBLE/OSBLE+ care about your privacy. Accordingly, we have established the privacy policy outlined below.
 ## How does OSBLE help you to protect your privacy?
 * We will never share your personal information or activities in OSBLE/OSBLE+ or the VS Plugin with third parties for commercial or marketing purposes.
