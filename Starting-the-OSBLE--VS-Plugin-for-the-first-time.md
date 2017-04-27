@@ -1,4 +1,3 @@
-# Starting the OSBLE+ VS plugin for the First Time
 After installing the OSBLE+ VS plugin and upon your next fresh launch of Visual Studio, you will be greeted with a welcome message asking you to log into the OSBLE+ VS plugin.  
 
 ![](Starting_the_OSBLE+_VS_Plugin_for_the_first_time_firstrun1.png)
