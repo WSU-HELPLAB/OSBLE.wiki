@@ -1,4 +1,4 @@
-# Retrieving a Forgotten Email Address
+## Retrieving a Forgotten Email Address
 If you've forgotten the email address that you used to register for OSBLE+, click the "help" link next to the "Email Address" label in the OSBLE+ VS Plugin login window:
 
 ![](Forgot_Email_login2.png)
