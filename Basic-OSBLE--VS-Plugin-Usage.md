@@ -1,9 +1,9 @@
-### External Links:
+## External Links:
 * [Activity feed](Activity-Feed)
 * [User profile page](User-Profile)
 * [Asking for help](Ask-for-Help)
 
-# Basic OSBLE+ VS Plugin Usage
+## Basic OSBLE+ VS Plugin Usage
 When installed, the OSBLE+ VS Plugin exposes the OSBLE+ VS Plugin toolbar inside of Visual Studio.  On most systems, the OSBLE+ VS Plugin toolbar will appear underneath the main menu options near the right-side of the screen:
 
 ![](Basic_OSBLE+_VS_Plugin_Usage_basic1.png)
