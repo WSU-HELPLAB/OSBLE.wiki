@@ -1,4 +1,3 @@
-# Recent Changes
 ### Release Notes
 ### 1.2.0.4 & 1.2.0.5
 **The OSBLE+ Visual Studio Plugin installer has been updated.**
