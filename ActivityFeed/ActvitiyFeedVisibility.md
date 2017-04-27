@@ -1,5 +1,5 @@
-# Selecting visiblity of your posts
-## Post Visibility Defaults
+## Selecting visiblity of your posts
+### Post Visibility Defaults
 
 
 By default, posts made on the activity feed will be visible to all users in the class (see image below).
@@ -26,7 +26,7 @@ Users are able to post the the following groups:
 - Selected Users
 [![Selected Users](ActivityFeed/visibility_7.png)](ActivityFeed/visibility_7.png)
 
-## Custom Visibility Groups: Selecting users...
+### Custom Visibility Groups: Selecting users...
 
 - Choosing "Selected Users..." from the dropdown will expand the user selection panel.
 [![select users 1](ActivityFeed/visibility_8.png)](ActivityFeed/visibility_8.png)
