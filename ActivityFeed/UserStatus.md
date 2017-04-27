@@ -1,4 +1,4 @@
-# Viewing User Status and Availability Details
+## Viewing User Status and Availability Details
 
 The activity feed now includes a "User Status/Availability" link (see images below).
 
