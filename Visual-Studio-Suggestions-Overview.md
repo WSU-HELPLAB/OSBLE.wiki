@@ -6,7 +6,7 @@ The OSBLE+ Visual Studio plugin now includes components for the "OSBLE+ Suggesti
 
 1.  Click the "?" on the OSBLE+ toolbar to manually show the OSBLE+ Suggestions window
 2.  The OSBLE+ Suggestions window contains:
-    *   The [Suggestions Dashboard](Suggestions/SuggestionsDashboard)
+    *   The [Suggestions Dashboard](SuggestionsDashboard)
     *   A list of OSBLE+ Suggestions (see below)
 
 ## OSBLE+ Suggestion components
