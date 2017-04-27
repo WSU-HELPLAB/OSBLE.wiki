@@ -1,4 +1,4 @@
-# Viewing and Modifying Post Visibility
+## Viewing and Modifying Post Visibility
 
 On mouseover, the tooltip will display the current post visiblity and list users the post is visible to.
 
