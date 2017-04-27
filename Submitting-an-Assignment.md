@@ -1,4 +1,4 @@
-# Submitting an Assignment Using the OSBLE+ VS Plugin
+## Submitting an Assignment Using the OSBLE+ VS Plugin
 This tutorial demonstrates how to submit an assignment using OSBLE+ VS Plugin.  Before you submit an assignment, please be sure that you have an active solution open inside of Visual Studio:
 
 ![](Submitting_an_Assignment_submit1.png)
