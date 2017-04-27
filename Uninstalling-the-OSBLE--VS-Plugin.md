@@ -1,4 +1,3 @@
-# Uninstalling the OSBLE+ VS Plugin
 Uninstalling the OSBLE+ VS Plugin is a simple process that is handled by Visual Studio's extension manager.  To uninstall the OSBLE+ VS Plugin, select the "Extensions and Updates…" option under the "Tools" menu.
 
 ![](Uninstalling_the_OSBLE+_VS_Plugin_uninstall1.png)
