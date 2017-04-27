@@ -20,7 +20,7 @@
 *   [Choosing a post visiblity (who can see your post)](ActvitiyFeedVisibility)
 *   [Modifying post visibility](ActvitiyFeedModifyVisibility)
 *   [Private Conversations](PrivateConversations)
-*   [Availability/Status Details](/Help/UserStatus)
+*   [Availability/Status Details](UserStatus)
 
 **_OSBLE+ Suggestions_**
 
