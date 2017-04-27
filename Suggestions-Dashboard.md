@@ -5,8 +5,8 @@ The OSBLE+ suggestions dashboard has the following components (see images below)
 [![suggestions dashboard](Suggestions/suggestions-dashboard-all-highlighted.png)](Suggestions/suggestions-dashboard-all-highlighted.png)
 
 1.  New suggestion notification icon. The header will also blink for 15 seconds when a new suggestion is present.
-2.  View private conversations (see [Private Conversations help](ActivityFeed/PrivateConversations) for details)
-3.  View your status/availability (see [Availability/Status Details help](ActivityFeed/UserStatus) for details)
+2.  View private conversations (see [Private Conversations help](PrivateConversations) for details)
+3.  View your status/availability (see [Availability/Status Details help](UserStatus) for details)
 4.  View dismissed suggestions (see below for more details)
 5.  View your user profile page.
 6.  Provide general feedback for the OSBLE+ suggestions system
