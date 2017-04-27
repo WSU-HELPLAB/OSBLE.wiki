@@ -1,4 +1,4 @@
-# Verifying Assignment Submissions
+## Verifying Assignment Submissions
 **Q: I just submitted my assignment, how do I know that my assignment was successfully submitted?**  
 
 ### Submit Assignment Confirmation Message:
