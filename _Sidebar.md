@@ -14,3 +14,15 @@
 * [Uninstalling the OSBLE+ VS Plugin](Uninstalling-the-OSBLE+-VS-Plugin)
 * [Privacy Policy](Privacy-Policy)
 * [Recent Changes](Recent-Changes)
+
+**_Activity Feed Usage_**
+*   [Activity feed post components](ActvitiyFeedComponents)
+*   [Choosing a post visiblity (who can see your post)](ActvitiyFeedVisibility)
+*   [Modifying post visibility](ActvitiyFeedModifyVisibility)
+*   [Private Conversations](PrivateConversations)
+*   [Availability/Status Details](/Help/UserStatus)
+
+**_OSBLE+ Suggestions_**
+
+*   [Visual Studio Plugin Components](VisualStudioSuggestionsOverview)
+*   [Using the Suggestions Dashboard](SuggestionsDashboard)
