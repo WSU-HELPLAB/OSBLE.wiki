@@ -12,6 +12,7 @@ The OSBLE+ Visual Studio plugin now includes components for the "OSBLE+ Suggesti
 ## OSBLE+ Suggestion components
 
 [![OSBLE+ Suggestion Components Highlighted](Suggestions/suggestions-general-highlighted.png)](Suggestions/suggestions-general-highlighted.png)
+
 An OSBLE+ suggestion contains the following components:
 
 1.  A title
