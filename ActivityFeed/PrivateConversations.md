@@ -1,4 +1,4 @@
-# Viewing Private Conversations
+## Viewing Private Conversations
 
 The activity feed now includes a "Private Conversations" link (see images below).
 
