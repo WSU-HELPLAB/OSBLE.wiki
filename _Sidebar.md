@@ -24,5 +24,5 @@
 
 **_OSBLE+ Suggestions_**
 
-*   [Visual Studio Plugin Components](VisualStudioSuggestionsOverview)
-*   [Using the Suggestions Dashboard](SuggestionsDashboard)
+*   [Visual Studio Plugin Components](Visual-Studio-Suggestions-Overview)
+*   [Using the Suggestions Dashboard](Suggestions-Dashboard)
