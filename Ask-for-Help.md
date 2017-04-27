@@ -1,4 +1,3 @@
-# Asking for Help
 As an alternative to posting questions directly in the activity feed, you may also highlight a given code segment within Visual Studio and select "ask for help."  Note that you may only select up to 750 characters.
 
 ![](Ask_for_Help_askforhelp1.png)
