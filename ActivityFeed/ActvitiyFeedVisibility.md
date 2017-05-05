@@ -6,6 +6,12 @@ By default, posts made on the activity feed will be visible to all users in the 
 
 [![default visibility](ActivityFeed/visibility_1.png)](ActivityFeed/visibility_1.png)
 
+Additionally, users have the option to anonymize their visible name on a post:
+
+[![default visibility](ActivityFeed/post_anonymously_1.png)](ActivityFeed/post_anonymously_1.png)
+
+Note that "Anonymous" posts will prevent the user's name from being shown on the activity feed but will also force the post visiblity to "Everyone"
+
 Users are able to post the the following groups:
 
 - Everyone (to the entire class)
