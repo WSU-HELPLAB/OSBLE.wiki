@@ -15,6 +15,14 @@
 * [Privacy Policy](Privacy-Policy)
 * [Recent Changes](Recent-Changes)
 
+**_OSBLE+ Dashboard_**
+* [Notifications](Notifications)
+* [Calendar](Calendar)
+* [Files & Links](Files-and-Links)
+* [Assignments](Assignments)
+* [Grades](Grades)
+* [Settings](Settings)
+
 **_Activity Feed Usage_**
 *   [Activity feed post components](ActvitiyFeedComponents)
 *   [Choosing a post visiblity (who can see your post)](ActvitiyFeedVisibility)
