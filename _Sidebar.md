@@ -19,6 +19,7 @@
 *   [Activity feed post components](ActvitiyFeedComponents)
 *   [Choosing a post visiblity (who can see your post)](ActvitiyFeedVisibility)
 *   [Modifying post visibility](ActvitiyFeedModifyVisibility)
+*   [Unanswered Posts](Unanswered-Posts)
 *   [Private Conversations](PrivateConversations)
 *   [Availability/Status Details](UserStatus)
 
