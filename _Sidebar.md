@@ -17,7 +17,8 @@
 
 **_OSBLE+ Dashboard_**
 * [Notifications](Notifications)
-* [Calendar](Calendar)
+* [Calendar](Calendar)  
+	* [Adding an event](Adding-an-event)
 * [Files & Links](Files-and-Links)
 * [Assignments](Assignments)
 * [Grades](Grades)
