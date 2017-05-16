@@ -8,7 +8,7 @@ In the Exams tab, you can see your scores on past exams.
 
 ![](Grades_Students_Main.png)
 
-In the Main tab, you can see your student ID number, your name, and current grades for previous assignments, quizzes, tests, and labs.
+In the Main tab, you can see your student ID number, your name, and current grades for previous assignments, quizzes, tests, and labs with the appropriate weights for each.
 
 ![](Grades_Students_Participation.png)
 
@@ -20,12 +20,18 @@ When you click the "Grades" tab, you can see the Gradebook for the course; for t
 
 ![](Grades_TA_Main.png)
 
-In this tab, you can see your students' ID numbers, names, and enter current grades for assignments, quizzes, tests, and labs. When entering grades, you can either enter them directly into the OSBLE interface or you can download a spreadsheet with all of the information on it, enter the grades in the spreadsheet, and upload the spreadsheet back onto OSBLE.
+In this tab, you can see your students' ID numbers, names, and enter current grades for assignments, quizzes, exams, and labs. When entering grades, you can either enter them directly into the OSBLE interface or you can download a spreadsheet with all of the information on it.
 
-![](Grades_TA_PA.png)
+## Downloading the Gradebook ##
 
-In the Programming Assignment tab, you can view and enter all students' grades individually. You can edit grades similarly in the Labs and Quizzes tabs.
+![](Grades_TA_Download1.png)
+Then select the format you would like to download; multiple .csv files in a zipped folder or one Excel spreadsheet:
+![](Grades_TA_Download2.png)
+When you are ready to upload the gradebook, select "Gradebook Options" again, and then select "Upload Gradebook(s)" to find the files:
+![](Grades_TA_Upload1.png)
+Once you have selected the Gradebooks to upload, click on "Upload Selected Gradebook(s)":
+![](Grades_TA_Upload2.png)
 
-# Instructors #
+## Using the OSBLE Gradebook ##
 
-![](VS_plugin_placeholder.png)
+In each tab of the Gradebook (in this class: Main, Programming Assignments, Labs, and Quizzes), you can view and enter all students' grades individually and enter the point value in the appropriate row/column.
