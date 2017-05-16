@@ -24,6 +24,7 @@ In this tab, you can see your students' ID numbers, names, and enter current gra
 
 ## Downloading the Gradebook ##
 
+Select "Gradebook Options":
 ![](Grades_TA_Download1.png)
 Then select the format you would like to download; multiple .csv files in a zipped folder or one Excel spreadsheet:
 ![](Grades_TA_Download2.png)
