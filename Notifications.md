@@ -2,9 +2,6 @@
   
   
   
-![](Notifications.png)
-
-![](Notifications.png)
 
 -Image of sidebar notification window
 
