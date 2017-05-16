@@ -1,3 +1,3 @@
 # Settings
 
-<p><a href="Settings/Settings_settings1.png"><img src="Settings/Settings_settings1.png" alt="Settings"></a></p>
+[![suggestions dashboard](Suggestions/suggestions-dashboard-all-highlighted.png)](Suggestions/suggestions-dashboard-all-highlighted.png)
