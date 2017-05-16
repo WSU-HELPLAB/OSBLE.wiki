@@ -1,16 +1,14 @@
 # The notification window
-  
-  
-  
 
--Image of sidebar notification window
+![](Notifications.png)
+
 
 This is a preview of your most recent, unread notifications.
 
 
 # Accessing all notifications
 
--Image of all notifications 
+![](Notifications2.png)
 
 All notifications that have been received for the current course
 
