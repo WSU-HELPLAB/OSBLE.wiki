@@ -1,4 +1,8 @@
 # The notification window
+  
+  
+  
+![](Notifications.png)
 
 -Image of sidebar notification window
 
