@@ -1,5 +1,7 @@
 # The notification window
 
+![](Notifications.png)
+
 -Image of sidebar notification window
 
 This is a preview of your most recent, unread notifications.
