@@ -1,4 +1,8 @@
 # The notification window
+  
+  
+  
+![](Notifications.png)
 
 ![](Notifications.png)
 
