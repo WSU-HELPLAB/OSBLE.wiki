@@ -35,4 +35,4 @@ Under "Email Notifications", you will have the option to change the notification
 
 ![Change Password](Settings/Settings_menu6.png)
 
-Under "Course and Community Menu", you will have the option to change the default course and edit the courses that are visible within the course drop down menu. The radio buttons to the left of the course name allow you to select the course Osble+ opens to by default. The check boxes to the right of the course name allow you to hide the course from the course drop down menu and withdraw from the course entirely.
+Under "Course and Community Menu", you will have the option to change the default course and edit the courses that are visible within the course drop down menu. The radio buttons to the left of the course name allow you to select the course Osble+ opens to by default. The check boxes to the right of the course name allow you to hide the course from the course drop down menu or withdraw from the course entirely.
