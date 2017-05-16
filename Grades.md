@@ -2,28 +2,28 @@
 
 When you click the "Grades" tab, you can see the Gradebook for the current course; for this course, the gradebook includes three tabs: Exams, Main, and Participation.
 
-![](Student_Grades_Exams.png)
+![](Student_Grades_Exams.PNG)
 
 In the Exams tab, you can see your scores on past exams.
 
-![](Student_Grades_Main.png)
+![](Student_Grades_Main.PNG)
 
 In the Main tab, you can see your student ID number, your name, and current grades for previous assignments, quizzes, tests, and labs.
 
-![](Student_Grades_Participation.png)
+![](Student_Grades_Participation.PNG)
 
 # Teaching Assistants #
 
 When you click the "Grades" tab, you can see the Gradebook for the course; for this course, the gradebook includes four tabs: Main, Programming Assignments, Labs, and Quizzes.
 
-![](TA_Grades_Main.png)
+![](TA_Grades_Main.PNG)
 
 In this tab, you can see your students' ID numbers, names, and enter current grades for assignments, quizzes, tests, and labs. When entering grades, you can either enter them directly into the OSBLE interface or you can download a spreadsheet with all of the information on it, enter the grades in the spreadsheet, and upload the spreadsheet back onto OSBLE.
 
-![](TA_Grades_PA.png)
+![](TA_Grades_PA.PNG)
 
 In the Programming Assignment tab, you can view and enter all students' grades individually. Similarly, in the Labs and Quizzes tabs, you can 
 
 # Instructors #
 
-![](VS_plugin_placeholder.png)
+![](VS_plugin_placeholder.PNG)
