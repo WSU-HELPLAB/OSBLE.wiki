@@ -37,9 +37,7 @@ Then upload the zipped folder.
 
 ### Extracting sheets from the workbook ###
 
-You can download the Excel Plugin and
-
-** Add images **
+You can download the Excel Plugin and import the gradebook directly through a new Excel workbook.
 
 Or if you don't want to install the plugin, open the workbook and select the first sheet; each sheet in the workbook represents a tab in the gradebook:
 
