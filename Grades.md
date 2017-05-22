@@ -24,8 +24,41 @@ Select "Gradebook Options":
 ![](Grades_TA_Download1.png)
 Then select the format you would like to download the gradebook as; multiple .csv files in a zipped folder or one Excel workbook:
 ![](Grades_TA_Download2.png)
-When you are ready to upload the gradebook, select "Gradebook Options" again, and then select "Upload Gradebook(s)" to find the files:
+
+## Uploading the Gradebook ##
+It is recommended that you edit the gradebook(s) you downloaded from OSBLE and then reupload it. When you are ready to upload the gradebook, select "Gradebook Options" again, and then select "Upload Gradebook(s)" to find the files:
 ![](Grades_TA_Upload1.png)
+
+### Individual .csv files ###
+
+If you downloaded the individual .csv files in a zipped folder, you can just extract those, edit them individually, compress them like so:
+
+Then upload the zipped folder.
+
+### Extracting sheets from the workbook ###
+
+You can download the Excel Plugin and
+
+** Add images **
+
+Or if you don't want to install the plugin, open the workbook and select the first sheet; each sheet in the workbook represents a tab in the gradebook:
+
+![](Grades_TA_SampleGradebook1.png)
+
+Go to File, then "Save As":
+
+![](Grades_TA_SampleGradebook2.png)
+
+Then save the page as a .csv file, being careful to name the csv files the tab names:
+
+![](Grades_TA_SampleGradebook3.png)
+
+You might get this warning; click OK.
+
+![](Grades_TA_SampleGradebook4.png)
+
+Continue until the rest of the workbook has been extracted.
+
 Once you have selected the files to upload, click on "Upload Selected Gradebook(s)":
 ![](Grades_TA_Upload2.png)
 
