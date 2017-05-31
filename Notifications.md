@@ -1,6 +1,6 @@
 # The notification window
 
-![Notifications](Notifications.png)
+[![Notifications](Notifications.png)](Notifications.png)
 
 
 This is a preview of your most recent, unread notifications.
