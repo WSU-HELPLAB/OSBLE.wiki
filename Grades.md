@@ -48,19 +48,19 @@ You can download the Excel Plugin and import the gradebook directly through a ne
 
 Or if you don't want to install the plugin, open the workbook and select the first sheet; each sheet in the workbook represents a tab in the gradebook:
 
-[![SampleGradebook1](Grades_TA_SampleGradebook1.png)](Grades_TA_SampleGradebook1.png)
+[![SampleGradebook](Grades_TA_SampleGradebook1.png)](Grades_TA_SampleGradebook1.png)
 
 Go to File, then "Save As":
 
-[![SampleGradebook2](Grades_TA_SampleGradebook2.png)](Grades_TA_SampleGradebook2.png)
+[![SampleGradebook](Grades_TA_SampleGradebook2.png)](Grades_TA_SampleGradebook2.png)
 
 Then save the page as a .csv file, being careful to name the csv files the tab names:
 
-[![SampleGradebook3(Grades_TA_SampleGradebook3.png)](Grades_TA_SampleGradebook3.png)
+[![SampleGradebook](Grades_TA_SampleGradebook3.png)](Grades_TA_SampleGradebook3.png)
 
 You might get this warning; click OK.
 
-[![SampleGradebook4](Grades_TA_SampleGradebook4.png)](Grades_TA_SampleGradebook4.png)
+[![SampleGradebook](Grades_TA_SampleGradebook4.png)](Grades_TA_SampleGradebook4.png)
 
 Continue until the rest of the workbook has been extracted.
 
