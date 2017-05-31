@@ -2,11 +2,11 @@
 
 When you click the "Grades" tab, you can see the Gradebook for the current course; for this course, the gradebook includes three tabs: Exams, Main, and Participation.
 
-![](Grades_Students_Main.png)
+[![Main Grade](Grades_Students_Main.png)](Grades_Students_Main.png)
 
 In the Main tab, you can see your student ID number, your name, and current grades for previous assignments, quizzes, tests, and labs with the appropriate weights for each.
 
-![](Grades_Students_Participation.png)
+[![Participation Grades](Grades_Students_Participation.png)](Grades_Students_Participation.png)
 
 In the Participation tab, you can see how may participation points you have acquired. Similarly in the Exams tab, you can see your scores on past exams.
 
@@ -14,20 +14,20 @@ In the Participation tab, you can see how may participation points you have acqu
 
 When you click the "Grades" tab, you can see the Gradebook for the course; for this course, the gradebook includes four tabs: Main, Programming Assignments, Labs, and Quizzes.
 
-![](Grades_TA_Main.png)
+[![TA Grades Main](Grades_TA_Main.png)](Grades_TA_Main.png)
 
 In this tab, you can see your students' ID numbers, names, and enter current grades for assignments, quizzes, exams, and labs. When entering grades, you can either enter them directly into the OSBLE interface or you can download an Excel workbook with all of the tabs as individual spreadsheets.
 
 ## Downloading the Gradebook ##
 
 Select "Gradebook Options":
-![](Grades_TA_Download1.png)
+[![TA Download 1](Grades_TA_Download1.png)](Grades_TA_Download1.png)
 Then select the format you would like to download the gradebook as; multiple .csv files in a zipped folder or one Excel workbook:
-![](Grades_TA_Download2.png)
+[![TA Download 2](Grades_TA_Download2.png)](Grades_TA_Download2.png)
 
 ## Uploading the Gradebook ##
 It is recommended that you edit the gradebook(s) you downloaded from OSBLE and then reupload it. When you are ready to upload the gradebook, select "Gradebook Options" again, and then select "Upload Gradebook(s)" to find the files:
-![](Grades_TA_Upload1.png)
+[![TA Upload](Grades_TA_Upload1.png)](Grades_TA_Upload1.png)
 
 ### Individual .csv files ###
 
@@ -41,24 +41,24 @@ You can download the Excel Plugin and import the gradebook directly through a ne
 
 Or if you don't want to install the plugin, open the workbook and select the first sheet; each sheet in the workbook represents a tab in the gradebook:
 
-![](Grades_TA_SampleGradebook1.png)
+[![TA Sample 1](Grades_TA_SampleGradebook1.png)](Grades_TA_SampleGradebook1.png)
 
 Go to File, then "Save As":
 
-![](Grades_TA_SampleGradebook2.png)
+[![TA Sample 2](Grades_TA_SampleGradebook2.png)](Grades_TA_SampleGradebook2.png)
 
 Then save the page as a .csv file, being careful to name the csv files the tab names:
 
-![](Grades_TA_SampleGradebook3.png)
+[![TA Sample 3](Grades_TA_SampleGradebook3.png)](Grades_TA_SampleGradebook3.png)
 
 You might get this warning; click OK.
 
-![](Grades_TA_SampleGradebook4.png)
+[![TA Sample 4](Grades_TA_SampleGradebook4.png)](Grades_TA_SampleGradebook4.png)
 
 Continue until the rest of the workbook has been extracted.
 
 Once you have selected the files to upload, click on "Upload Selected Gradebook(s)":
-![](Grades_TA_Upload2.png)
+[![TA Upload 2](Grades_TA_Upload2.png)](Grades_TA_Upload2.png)
 
 ## Using the OSBLE Gradebook ##
 
