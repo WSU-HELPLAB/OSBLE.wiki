@@ -23,7 +23,7 @@
 * [Assignments](Assignments)
 * [Grades](Grades)
 	* [Students](Students)
-	* [Teaching Assistants](Teaching Assistants)
+	* [Teaching Assistants](Teaching-Assistants)
 * [Settings](Settings)
 
 **_Activity Feed Usage_**
