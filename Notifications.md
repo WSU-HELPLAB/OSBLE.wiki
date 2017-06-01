@@ -1,6 +1,6 @@
 # The notification window
 
-![Notifications](Notifications.png)
+[![Notifications](Notifications.png)](Notifications.png)
 
 
 This is a preview of your most recent, unread notifications.
@@ -8,7 +8,7 @@ This is a preview of your most recent, unread notifications.
 
 # Accessing all notifications
 
-![All Notifications](Notifications2.png)
+[![All Notifications](Notifications2.png)](Notifications2.png)
 
 All notifications that have been received for the current course
 

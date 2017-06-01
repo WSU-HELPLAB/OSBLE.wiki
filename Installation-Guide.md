@@ -2,15 +2,15 @@ This page will guide you through the OSBLE+ VS Plugin simple installation proces
 
 _Note that the plugin version may be different than what is displayed below._
 
-![](Installation_Guide_download1.png)
+[![Install Guide Download](Installation_Guide_download1.png)](Installation_Guide_download1.png)
 
 To install the OSBLE+ VS Plugin, you must download and install both the prerequisites file as well as the main VSIX file.  Be sure to download the files appropriate to your version of Visual Studio.  Begin by downloading and installing the prerequisite files:
 
-![](Installation_Guide_prereqs1.png)
+[![Install Guide Prereq1](Installation_Guide_prereqs1.png)](Installation_Guide_prereqs1.png)
 
 Having installed the prerequisite files, next download and install the VSIX file appropriate to your version of Visual Studio.
 
-![](Installation_Guide_prereqs2.png)
+[![Install Guide Prereq2](Installation_Guide_prereqs2.png)](Installation_Guide_prereqs2.png)
 
 After successfully installing the VSIX, you must now close and reopen all open instances of Visual Studio.  At this point, you may be interested in reading about [Starting the OSBLE+ VS Plugin for the First Time](Starting-the-OSBLE+-VS-Plugin-for-the-First-Time).
 

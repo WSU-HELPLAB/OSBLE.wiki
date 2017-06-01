@@ -1,8 +1,8 @@
 ## Retrieving a Forgotten Email Address
 If you've forgotten the email address that you used to register for OSBLE+, click the "help" link next to the "Email Address" label in the OSBLE+ VS Plugin login window:
 
-![](Forgot_Email_login2.png)
+[![Forgot Email](Forgot_Email_login2.png)](Forgot_Email_login2.png)
 
 This will bring up a web link that allows you to find your email address.  To complete, simply select your university and enter your student ID number.  Clicking the "Find Username" will display your email address on the screen.
 
-![](Forgot_Email_forgotten_username.png)
+[![Forgot Username](Forgot_Email_forgotten_username.png)](Forgot_Email_forgotten_username.png)
