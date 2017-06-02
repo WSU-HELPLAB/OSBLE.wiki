@@ -21,7 +21,7 @@
 	* [Adding an event](Adding-an-event)
 * [Files & Links](Files-and-Links)
 * [Assignments](Assignments)
-* [Grades](Grades)
+* Grades
 	* [Students](Students)
 	* [Teaching Assistants](Teaching-Assistants)
 * [Settings](Settings)
