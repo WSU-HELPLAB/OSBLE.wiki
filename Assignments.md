@@ -17,7 +17,7 @@ Here is a detailed view of a selected assignment, before a submission has been g
   
   
   
-[![AssignmentAfter](Homework_After_Submit.png)](Homework_After_Submit.png)
+[![AssignmentAfter](Homework_After_Grade.png)](Homework_After_Grade.png)
   
   
 And this is the assignment details page after the instructor has graded your submission.
