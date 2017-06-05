@@ -1,4 +1,4 @@
-This page will guide you through the OSBLE+ VS Plugin simple installation process.  The first step is to download the plugin and prerequisite install files on the [downloads](https://osble.codeplex.com/releases) page.
+This page will guide you through the OSBLE+ VS Plugin simple installation process.  The first step is to download the plugin and prerequisite install files on the [downloads](https://github.com/WSU-HELPLAB/OSBLE/releases/tag/v1.2.1.5) page.
 
 _Note that the plugin version may be different than what is displayed below._
 
